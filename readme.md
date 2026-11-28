@@ -19,17 +19,16 @@ A lightweight, interactive command-line utility built in Python to streamline lo
 ### Installation
 1. Clone the repository to your local machine:
    ```bash
-   git clone https://github.com/sanskirtraut/python-file-transfer-manager.git
+   git clone https://github.com/sanskirtraut/cli-file-transfer-utility.git
    ```
 2. Navigate into the project directory:
    ```bash
-   cd python-file-transfer-manager
+   cd cli-file-transfer-utility
    ```
 3. Run the application:
    ```bash
    python main.py
    ```
-   *(Note: Replace `main.py` with `menu.py` if you kept the original filename.)*
 
 ---
 
@@ -61,12 +60,12 @@ Once launched, you will be presented with the following 7 options:
 6. View transfer history
 7. Exit
 Enter Selection (1-7): 1
-enter source folder path: C:\Users\sansc\Downloads\TransferProject\source
-Setting source folder to:  C:\Users\sansc\Downloads\TransferProject\source
+enter source folder path: C:\Users\username\Downloads\TransferProject\source
+Setting source folder to:  C:\Users\username\Downloads\TransferProject\source
 
 Enter Selection (1-7): 2
-enter destination folder path: C:\Users\sansc\Downloads\TransferProject\destination
-Setting destination folder to:  C:\Users\sansc\Downloads\TransferProject\destination
+enter destination folder path: C:\Users\username\Downloads\TransferProject\destination
+Setting destination folder to:  C:\Users\username\Downloads\TransferProject\destination
 
 Enter Selection (1-7): 5
 Transferring all files...
@@ -76,6 +75,6 @@ Transferred: report.pdf
 Enter Selection (1-7): 6
 
 === Transfer History ===
-Transferred 'notes.txt' to 'C:\Users\sansc\Downloads\TransferProject\destination'
-Transferred 'report.pdf' to 'C:\Users\sansc\Downloads\TransferProject\destination'
+Transferred 'notes.txt' to 'C:\Users\username\Downloads\TransferProject\destination'
+Transferred 'report.pdf' to 'C:\Users\username\Downloads\TransferProject\destination'
 ```
